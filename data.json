@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1",
+    "title": "HVAC Annual Service",
+    "category": "hvac",
+    "cost": "250.00",
+    "date": "2024-01-15",
+    "description": "General inspection and filter replacement for both units. Verified refrigerant levels.",
+    "createdAt": "2024-01-15T12:00:00.000Z"
+  },
+  {
+    "id": "2",
+    "title": "Roof Shingle Repair",
+    "category": "roof",
+    "cost": "450.00",
+    "date": "2023-11-20",
+    "description": "Replaced missing shingles on the south-east corner after the storm.",
+    "createdAt": "2023-11-20T12:00:00.000Z"
+  },
+  {
+    "id": "3",
+    "title": "Front Door Weatherstripping",
+    "category": "doors",
+    "cost": "45.00",
+    "date": "2023-12-05",
+    "description": "Replaced worn seals on the main entry door to improve energy efficiency.",
+    "createdAt": "2023-12-05T12:00:00.000Z"
+  },
+  {
+    "id": "c5a5e6a1-d3cc-437a-838d-d8c595341849",
+    "title": "Garden Fence Repair",
+    "category": "hvac",
+    "cost": "150",
+    "date": "2026-02-17",
+    "description": "",
+    "createdAt": "2026-02-17T12:00:00.957Z"
+  }
+]
