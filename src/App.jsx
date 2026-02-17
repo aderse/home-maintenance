@@ -51,6 +51,7 @@ const CATEGORIES = [
   { id: 'hvac', name: 'HVAC', icon: '❄️' },
   { id: 'vehicles', name: 'Vehicles', icon: '🚗' },
   { id: 'lawn', name: 'Lawn & Garden', icon: '🌿' },
+  { id: 'pets', name: 'Pet Care', icon: '🐾' },
 ];
 
 function App() {
@@ -352,6 +353,10 @@ function App() {
             />
           </div>
           <div className="header-actions">
+            <button className="btn-success" onClick={() => setView('add')}>
+              <Plus size={20} />
+              <span>Add Record</span>
+            </button>
             <button className="btn-primary" onClick={() => setView('add-reminder')}>
               <Bell size={20} />
               <span>New Reminder</span>
@@ -680,6 +685,7 @@ function App() {
         .header-search input { background: transparent; border: none; padding: 0; width: 100%; font-size: 0.9rem; color: var(--text-primary); }
         .header-search input:focus { box-shadow: none; }
         .search-icon { color: var(--text-tertiary); }
+        .header-actions { display: flex; gap: 1rem; align-items: center; }
         .content-body { padding: 2rem; max-width: 1400px; margin: 0 auto; width: 100%; }
 
         /* Dashboard Styles */
