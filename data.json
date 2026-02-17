@@ -1,38 +1,78 @@
-[
-  {
-    "id": "1",
-    "title": "HVAC Annual Service",
-    "category": "hvac",
-    "cost": "250.00",
-    "date": "2024-01-15",
-    "description": "General inspection and filter replacement for both units. Verified refrigerant levels.",
-    "createdAt": "2024-01-15T12:00:00.000Z"
-  },
-  {
-    "id": "2",
-    "title": "Roof Shingle Repair",
-    "category": "roof",
-    "cost": "450.00",
-    "date": "2023-11-20",
-    "description": "Replaced missing shingles on the south-east corner after the storm.",
-    "createdAt": "2023-11-20T12:00:00.000Z"
-  },
-  {
-    "id": "3",
-    "title": "Front Door Weatherstripping",
-    "category": "doors",
-    "cost": "45.00",
-    "date": "2023-12-05",
-    "description": "Replaced worn seals on the main entry door to improve energy efficiency.",
-    "createdAt": "2023-12-05T12:00:00.000Z"
-  },
-  {
-    "id": "c5a5e6a1-d3cc-437a-838d-d8c595341849",
-    "title": "Garden Fence Repair",
-    "category": "hvac",
-    "cost": "150",
-    "date": "2026-02-17",
-    "description": "",
-    "createdAt": "2026-02-17T12:00:00.957Z"
-  }
-]
+{
+  "maintenance": [
+    {
+      "id": "1",
+      "title": "HVAC Annual Service",
+      "category": "hvac",
+      "cost": "250.00",
+      "date": "2024-01-15",
+      "description": "General inspection and filter replacement for both units. Verified refrigerant levels.",
+      "createdAt": "2024-01-15T12:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "title": "Roof Shingle Repair",
+      "category": "roof",
+      "cost": "450.00",
+      "date": "2023-11-20",
+      "description": "Replaced missing shingles on the south-east corner after the storm.",
+      "createdAt": "2023-11-20T12:00:00.000Z"
+    },
+    {
+      "id": "3",
+      "title": "Front Door Weatherstripping",
+      "category": "doors",
+      "cost": "45.00",
+      "date": "2023-12-05",
+      "description": "Replaced worn seals on the main entry door to improve energy efficiency.",
+      "createdAt": "2023-12-05T12:00:00.000Z"
+    },
+    {
+      "id": "0169a421-50b9-48f8-bed5-8d40e1a02546",
+      "title": "Check HVAC Filters",
+      "category": "hvac",
+      "cost": "0.00",
+      "date": "2026-02-17",
+      "description": "Completed from reminder.",
+      "createdAt": "2026-02-17T12:09:36.839Z"
+    },
+    {
+      "id": "accf2eb7-e02a-4072-b125-6ea926e8562c",
+      "title": "Check Oil",
+      "category": "vehicles",
+      "cost": "0.00",
+      "date": "2026-02-17",
+      "description": "Completed from reminder.",
+      "createdAt": "2026-02-17T12:12:48.865Z"
+    },
+    {
+      "id": "74db7aff-fb2a-4918-aa05-d70564f5f368",
+      "title": "Check Oil",
+      "category": "vehicles",
+      "cost": "0.00",
+      "date": "2026-02-17",
+      "description": "Completed from reminder.",
+      "createdAt": "2026-02-17T12:20:56.972Z"
+    }
+  ],
+  "reminders": [
+    {
+      "id": "4a84071a-554d-40b4-b057-12580b7e9b58",
+      "title": "Check Oil",
+      "category": "vehicles",
+      "frequency": 3,
+      "frequencyUnit": "months",
+      "lastCompleted": "2026-02-17",
+      "nextDue": "2026-05-17"
+    },
+    {
+      "id": "8fc2f5b1-a2c6-4f3d-b29d-630dcfb7cc42",
+      "title": "Check HVAC Filters",
+      "category": "hvac",
+      "frequency": 3,
+      "frequencyUnit": "months",
+      "lastCompleted": null,
+      "nextDue": "2026-05-17"
+    }
+  ]
+}

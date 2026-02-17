@@ -21,7 +21,7 @@ async function readData() {
         return JSON.parse(data);
     } catch (error) {
         console.error('Error reading data:', error);
-        return [];
+        return { maintenance: [], reminders: [] };
     }
 }
 
@@ -35,15 +35,21 @@ async function writeData(data) {
 }
 
 // Routes
-app.get('/api/maintenance', async (req, preoccupation) => {
+app.get('/api/data', async (req, res) => {
     const data = await readData();
-    preoccupation.json(data);
+    res.json(data);
 });
 
-app.post('/api/maintenance', async (req, preoccupation) => {
+app.post('/api/data', async (req, res) => {
     const newData = req.body;
     await writeData(newData);
-    preoccupation.json({ success: true });
+    res.json({ success: true });
+});
+
+// Legacy routes for backward compatibility (optional but safer)
+app.get('/api/maintenance', async (req, res) => {
+    const data = await readData();
+    res.json(data.maintenance || []);
 });
 
 app.listen(PORT, () => {
